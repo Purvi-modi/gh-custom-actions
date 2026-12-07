@@ -67,7 +67,6 @@ jobs:
         run: echo "Deploying..."
   information:
     runs-on: ubuntu-latest
-    uses: ./.github/actions/deploy-s3-javascript
     steps:
       - name: Get code
         uses: actions/checkout@v4
