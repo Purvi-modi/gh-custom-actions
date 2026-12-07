@@ -10,9 +10,13 @@ jobs:
       - name: Get code
         uses: actions/checkout@v4
       - name: load & cache dependencies
+        id: load-cache
         uses: ./.github/actions/cached-deps
         with:
           caching: 'false'
+      - name: Output Informations
+        run: |
+          echo "Cache used? ${{ steps.load-cache.outputs.used-cache }}"
       - name: Lint code
         run: npm run lint
   test:
