@@ -9,9 +9,9 @@ function run(){
 
     // 2. upload to s3
     const s3Uri = `s3://${bucket}`
-    exec.exec(`aws s3 sync ${distFolder} ${s3Uri} --region ${bucketRegion}`);
+    exec(`aws s3 sync ${distFolder} ${s3Uri} --region ${bucketRegion}`);
 
-    
+
 }
 
 run();  
