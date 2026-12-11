@@ -80,7 +80,7 @@ jobs:
       - name: Get AWS permissions
         uses: aws-actions/configure-aws-credentials@v2
         with:
-          role-to-assume: arn:aws:iam::828538580557:role/GithubDemo1
+          role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/GithubDemo1
           aws-region: us-east-1
       - name: Deploy site
         id: deploy
