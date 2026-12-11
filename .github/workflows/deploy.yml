@@ -77,7 +77,7 @@ jobs:
 
             console.log('OIDC Subject:', payload.sub);
             console.log('OIDC Audience:', payload.aud);
-      - name: Get AWS permission
+      - name: Get AWS permissions
         uses: aws-actions/configure-aws-credentials@v2
         with:
           role-to-assume: arn:aws:iam::828538580557:role/GithubDemo1
